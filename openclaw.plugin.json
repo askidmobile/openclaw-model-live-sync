@@ -1,0 +1,22 @@
+{
+  "id": "model-live-sync",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": { "type": "boolean" },
+      "syncOnStart": { "type": "boolean" },
+      "intervalMinutes": { "type": "number", "minimum": 0 },
+      "providers": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    }
+  },
+  "uiHints": {
+    "enabled": { "label": "Enabled" },
+    "syncOnStart": { "label": "Sync on gateway start" },
+    "intervalMinutes": { "label": "Sync interval (minutes)" },
+    "providers": { "label": "Providers" }
+  }
+}

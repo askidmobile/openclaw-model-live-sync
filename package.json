@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-model-live-sync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenClaw plugin that syncs live provider model catalogs and enriches them with models.dev metadata",
+  "license": "MIT",
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "models",
+    "models.dev",
+    "openai",
+    "openrouter",
+    "github-copilot"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/askidmobile/openclaw-model-live-sync.git"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
