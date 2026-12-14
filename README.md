@@ -1,5 +1,7 @@
 # model-live-sync
 
+[Telegram channel](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 OpenClaw plugin that syncs model catalogs from live provider APIs and enriches them with metadata from [models.dev](https://models.dev).
 
 ## Why this exists
